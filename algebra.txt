@@ -1,0 +1,40 @@
+500 daily bonus
+1000 joining bonus(fixed for everyone)
+
+day 0= 1000rs
+day 1=1500rs(with added bonus 500rs)
+day 2=2000rs
+day 3=2500
+
+formulaa to caculte linear graph
+ y=mx+b 
+
+y=final salary prediction , in ml langauge output or result
+x=days worked,input
+m=500/per day bonus,rate of change 
+b=1000 bonus,starting point x=0
+
+so our formula will be  
+
+y=500*x+1000
+so total salary for 4 days work is
+y=500*4+1000
+y=3000rs
+-----------------------
+
+VECTORS
+height=170cm , weight=85kg
+store in or reprsent in vector form
+[170,85]
+
+low sd=close the values in the data set iss close to each other
+high sd=far the value in data set is far from each other
+
+close value eg:-
+Class A
+[60,62,61,59,60]
+
+far value eg:-
+Class B 
+[70,30,55,98,16]
+in ml this use for  data preparation normalization and outlining

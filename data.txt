@@ -1,0 +1,24 @@
+Car Brand-BMW,Audi,Suzuki
+Fule Type-Petrol,Diesel,change
+
+Machine will not understand the Nameslike
+BMW?,Petrol?
+
+in future we will use methods like
+linearRigression,KNN,Decision Tree
+to train our model
+
+so it will allot a number to 
+Eg:-
+BMW-0
+Suzuki-1
+Audi-2
+
+OR 
+
+BMW-[1,0,0]
+Audi-[0,1,0]
+Suzuki-[0,0,1]
+
+This is called Label Encoding or one-hot coding
+

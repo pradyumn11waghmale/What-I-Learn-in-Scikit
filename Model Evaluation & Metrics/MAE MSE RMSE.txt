@@ -1,0 +1,45 @@
+to calculate the Error by a model we used this three techniques called 
+MAE,MSE,RMSE
+eg:-
+     
++---------+--------+---------+------+
+| Student | Real M | Model P | Mist |
++---------+--------+---------+------+
+| A       | 90     | 85      | 5    |
+| B       | 60     | 70      | 10   |
+| C       | 80     | 70      | 10   |
+| D       | 100    | 95      | 5    |
++---------+--------+---------+------+
+
+In this we have to judge the model the model by using this mistake numbers
+
+
+Formula for MAE (Mean Absolute Error)
+1.Take the mistake difference
+2.remove the minus sign
+3.add all the mistake amount
+4.divide the sum of step 3
+5.take the Average of the Step 3
+
+Eg:-
+5+10+5+10=30
+30/4=7.5 Average
+
+MSE (Mean Squared Error)
+in this method we Take the Mistakes and transform them in much Bigger Mistakes Value
+by Squaring the mistake Value
+
+Eg:
+ 5x5=25
+ 10x10=100
+ 10x10=100
+ 5x5=25
+ 250/4=62.5 is an Average
+
+Why to Aquare Them?
+See if we Square them the Mistaakes will see Bigger and Highlighted MSE Bade Numbers ko CLearly Standout karke dikhaa dega ki
+Apki Mchine Iss Ek Jagah Galat Hai 
+and the Average is in Squaared Units So ans is=60.5(marks^2)
+
+RMSE(Root Mean Square Error)
+Jo Hamara ANs Nikla tha MSE say usko Wapas Original Unit mai daal do

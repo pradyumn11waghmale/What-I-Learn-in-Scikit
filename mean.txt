@@ -1,0 +1,71 @@
+60,70,80,80,85,90,100
+7 sstudents
+
+overall average?(mean)
+middle students?(median)
+score appeared?(mode)
+
+formula
+
+mean=(x1+x2+......xn)/n
+median=tke middle value if set is in odd number,if the set is in even number eg:-20,10,30,40
+first arrnge then in proper asscending order 10,20,30,40 then take average to number in middle eg:-20+30/2
+mode=most repeated vlue in set
+
+--------------
+
+Q1=score=10,20,30
+mean
+add=10+20+30=60
+count=3
+mean=60/3=20
+
+median=20
+
+mode:-there is no mode because all values are unique
+
+--------------------------
+
+Q2(Assigment)
+50,70,70,90,45,76,99,88
+mean=73.5
+median=45,50,70,70,76,88,90,99
+70+76/2=73
+mode=70(most repeated value)
+
+-------------------------------
+actual value y_true=what really happen
+predicted value y_pred=hat our model thinks will
+
+data:[25,27,30,28,32,29,3000]
+3000
+mistankly type 3000 it is outlyer it is diffivult for agent to read this vlue so we have to mean median and mode 
+
+----------------------------
+percentage
+60 run in 100 balls
+60:100
+60% strike rate 
+
+Accuracy=(Corrected prediction/Total prediction)
+precision=(True positives/total predictive positive)
+recall=(true positive/total actual positives)
+
+percentage= out of 100 how much happened
+ratio=comparison
+a:b a/b
+
+p=(part/whole)*100
+ratio=part/whole
+
+eg:-spamm email checker
+
+toata=100(total number of mails)
+correct=90(corrected spam)
+wrong=10(they are wron they are not spam)
+accuracy=(90/100)*100=90% model succesition rate
+
+15 actual spam from 20 spam emails
+precision=15/20=0.75=75% succesion in term of precision 
+
+

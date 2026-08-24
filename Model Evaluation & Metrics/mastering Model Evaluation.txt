@@ -1,0 +1,49 @@
+             Mastering Model Evaluation
+            
+This use to Mesure the performance of the our model 
+and for the mesurement which metrices are require we are studing in this 
+folder
+
+
+
+
+        Sklearn Matrices
+    Master the Use of'Sklearn.metrices'for 
+    comprehensive model evaluation by using sklearn metrics we Use
+           metrices given below
+
+
+
+           Regression Metrices
+  Learn to evaluate models using MAE,
+  MSE and RMSE (MAE,MSE and RMSE)*****
+
+            Confusion Matrix
+    Understand how to use a confusion matrix to
+              analayze model performance
+
+              Classification Matrics
+   Learn to evaluate Classification models using
+   Accurecy,precision ,recall,F1 Score
+-----------------------------------------------------------------------------------
+   Classification Matrics:=
+   1.Accuracy:- PErcentage of Total Preiction jo model Ny sahi lgaya hai
+     Eg:Model test 100 People and he corrected 90 from 100 
+     Then Accuracy is 90% means kitne percentage of prediction Humare Model Sahi Lagaye
+      
+      Formula:
+      accuracy=Correct_prediction/Total_prediction
+
+   2.Precision:-Our model sys positive Then Ho often our Model says positive
+    This Came in clutch when we have to avoid False Claim
+    Eg:We have a Covid Camp here we quanrentine 10 peopl from which
+    6 are ctually Infected So the precision is 60%
+
+  3.Recall:- Jo Moel nai kaid kara tha usme actual kitne positive case the
+   Eg:The actualPeople Who havecovid according to our model is 6
+   But in Actual There are 8 People who have code  So
+
+   Formula:8/6=75% Recall is there 
+
+  4.F1 Score:- it mantains Between Precision and recall smart balance
+  
